@@ -85,7 +85,7 @@ T(7, 2, "sia", "손 하나", "볼에 댄 손(A)과, 입을 가린 손으로 바�
 T(8, 1, "doctor", "여섯 줄 대 한 낱말", "여섯 줄로 쓴 짜증(A)과, 'irritated' 한 낱말만 남긴 B를 비교합니다.",
   "박사 — 여섯 줄 지시문으로 만든 참는 짜증",
   ("irritation held back (anger family)", "4 out of 10", "one brow lower, eyes glancing away", "lips shut, ONLY one mouth corner down, ONE vein mark", "bust, three-quarter view"),
-  "B — 한 낱말만", "박사 — 'irritated professor' 한 낱말로 만든 얼굴", "Replace all expression lines with just one word: irritated",
+  "B — 한 낱말만", "박사 — 'irritated professor' 한 낱말로 만든 얼굴", "Replace all expression lines with just one word: irritated (an instruction only; do NOT write this word or any text in the image)",
   [("A가 짜증의 크기인가", "#s1"), ("B는 크기가 제멋대로인가", "#s1"), ("둘 다 안경·흰 줄이 같은가", None)])
 T(8, 2, "teacher", "라이브러리 카드", "작화선생의 B17 울음 카드(A)와, 배율을 무시하고 크게 운 B를 비교합니다.",
   "작화선생 — 입술을 다물고 눈이 젖은, 작화선생다운 울음 카드",

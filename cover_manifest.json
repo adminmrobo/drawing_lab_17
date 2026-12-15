@@ -2,442 +2,442 @@
  "cover_index": {
   "page": "index.html",
   "alt": "픽셀 표지 — cover_index",
-  "status": "pending"
+  "status": "redo"
  },
  "cover_01": {
   "page": "01_joy.html",
   "alt": "픽셀 표지 — cover_01",
-  "status": "pending"
+  "status": "done"
  },
  "cover_02": {
   "page": "02_surprise.html",
   "alt": "픽셀 표지 — cover_02",
-  "status": "pending"
+  "status": "redo"
  },
  "cover_03": {
   "page": "03_anger.html",
   "alt": "픽셀 표지 — cover_03",
-  "status": "pending"
+  "status": "done"
  },
  "cover_04": {
   "page": "04_sad.html",
   "alt": "픽셀 표지 — cover_04",
-  "status": "pending"
+  "status": "done"
  },
  "cover_05": {
   "page": "05_dislike.html",
   "alt": "픽셀 표지 — cover_05",
-  "status": "pending"
+  "status": "done"
  },
  "cover_06": {
   "page": "06_fear.html",
   "alt": "픽셀 표지 — cover_06",
-  "status": "pending"
+  "status": "redo"
  },
  "cover_07": {
   "page": "07_body_angle.html",
   "alt": "픽셀 표지 — cover_07",
-  "status": "pending"
+  "status": "done"
  },
  "cover_08": {
   "page": "08_gemini_sheet.html",
   "alt": "픽셀 표지 — cover_08",
-  "status": "pending"
+  "status": "done"
  },
  "cover_09": {
   "page": "09_failure_lab.html",
   "alt": "픽셀 표지 — cover_09",
-  "status": "pending"
+  "status": "done"
  },
  "cover_10": {
   "page": "practice/index.html",
   "alt": "픽셀 표지 — cover_10",
-  "status": "pending"
+  "status": "done"
  },
  "b1_1_steps": {
   "page": "01_joy.html",
   "alt": "하루의 기쁨 다섯 단계 — 왼쪽부터 미소, 기쁨, 즐거움, 웃음, 크게 웃음. 오른쪽으로 갈수록 눈이 감기고 입이 열린다",
-  "status": "pending"
+  "status": "done"
  },
  "b1_2_sound": {
   "page": "01_joy.html",
   "alt": "하루의 세 얼굴 — 입을 닫은 조용한 미소, 손으로 입을 가리고 키득거리는 얼굴, 고개를 젖히고 소리 내어 웃는 얼굴",
-  "status": "pending"
+  "status": "done"
  },
  "b1_3_situ": {
   "page": "01_joy.html",
   "alt": "하루의 기쁨 네 장면 — 휴대전화를 보며 몰래 웃는 얼굴, 친구와 손뼉을 치며 웃는 얼굴, 칭찬에 볼을 붉히며 손을 볼에 댄 얼굴, 트로피를 들고 턱을 든 뿌듯한 얼굴",
-  "status": "pending"
+  "status": "done"
  },
  "b1_4_flow": {
   "page": "01_joy.html",
   "alt": "하루의 세 컷 흐름 — 상자를 든 무표정, 뚜껑을 열고 눈이 커진 알아챔, 안을 보고 활짝 웃는 기쁨",
-  "status": "pending"
+  "status": "done"
  },
  "b2_1_white": {
   "page": "02_surprise.html",
   "alt": "모아의 놀람 세 장 — 평소 눈, 눈을 크게 뜬 놀람, 눈동자가 작아져 흰자가 드러난 깜짝 놀람",
-  "status": "pending"
+  "status": "done"
  },
  "b2_2_shaken": {
   "page": "02_surprise.html",
   "alt": "모아의 두 얼굴 — 정면을 보며 놀란 얼굴, 시선이 옆으로 흔들리고 입이 물결치며 땀을 흘리는 동요한 얼굴",
-  "status": "pending"
+  "status": "done"
  },
  "b2_3_shock": {
   "page": "02_surprise.html",
   "alt": "모아의 쇼크 — 크게 뜬 눈에 하이라이트가 없고, 얼굴이 창백하며 이마에 푸른 세로줄 그늘이 내린 굳은 얼굴",
-  "status": "pending"
+  "status": "done"
  },
  "b2_4_next": {
   "page": "02_surprise.html",
   "alt": "모아의 놀람 다음 네 갈래 — 가운데 깜짝 놀란 얼굴에서 기쁨, 분노, 두려움, 슬픔으로 넘어가는 네 얼굴",
-  "status": "pending"
+  "status": "done"
  },
  "b3_1_score": {
   "page": "03_anger.html",
   "alt": "박사의 분노 네 단계 — 미간만 모인 짜증, 눈썹이 내려간 분노, 이를 보인 화, 김이 나는 격노",
-  "status": "pending"
+  "status": "done"
  },
  "b3_2_irrit": {
   "page": "03_anger.html",
   "alt": "박사의 짜증 — 한쪽 눈썹과 한쪽 입꼬리만 내려가고 시선을 옆으로 피하며 관자놀이에 핏대 하나가 선 얼굴, 팔짱을 낌",
-  "status": "pending"
+  "status": "done"
  },
  "b3_3_rage": {
   "page": "03_anger.html",
   "alt": "박사의 격노 — 머리카락이 곤두서고 머리 위로 김이 나며, 이마에 핏대가 서고 고개를 앞으로 내밀어 소리치는 얼굴, 주먹을 쥠",
-  "status": "pending"
+  "status": "done"
  },
  "b3_4_kind": {
   "page": "03_anger.html",
   "alt": "네 가지 화내는 법 — 박사의 터뜨리는 화, 박사의 조용한 분노, 웃으며 화내는 시아, 볼을 부풀린 처진 눈의 모아",
-  "status": "pending"
+  "status": "done"
  },
  "b4_1_hachi": {
   "page": "04_sad.html",
   "alt": "시아의 눈썹 세 단계 — 살짝 시무룩한 얼굴, 八자가 뚜렷한 슬픔, 눈썹이 크게 기운 깊은 슬픔. 입은 세 장 모두 거의 같다",
-  "status": "pending"
+  "status": "done"
  },
  "b4_2_gaze": {
   "page": "04_sad.html",
   "alt": "시아의 두 슬픔 — 고개를 숙이고 발밑을 보는 풀죽은 얼굴, 창가에서 먼 곳을 바라보는 쓸쓸한 옆얼굴",
-  "status": "pending"
+  "status": "done"
  },
  "b4_3_cry": {
   "page": "04_sad.html",
   "alt": "시아의 울음 세 단계 — 입을 다물고 눈물 한 줄기, 입이 물결치며 우는 얼굴, 눈을 질끈 감고 입을 크게 열어 통곡하는 얼굴",
-  "status": "pending"
+  "status": "done"
  },
  "b4_4_hold": {
   "page": "04_sad.html",
   "alt": "시아의 참는 슬픔 — 입술을 앙다물고 눈가와 볼이 붉어진 얼굴, 그리고 표정은 거의 그대로인 채 눈물 한 줄기가 흐르는 얼굴",
-  "status": "pending"
+  "status": "done"
  },
  "b5_1_away": {
   "page": "05_dislike.html",
   "alt": "작화선생의 두 얼굴 — 음료를 향해 다가가며 노려보는 분노, 같은 음료에서 고개를 돌리고 몸을 뒤로 뺀 싫음",
-  "status": "pending"
+  "status": "done"
  },
  "b5_2_trouble": {
   "page": "05_dislike.html",
   "alt": "작화선생의 곤란 — 八자 눈썹에 억지로 웃는 입, 뺨에 땀 한 방울, 손가락으로 볼을 긁으며 두툼한 스케치북 더미를 받는 얼굴",
-  "status": "pending"
+  "status": "done"
  },
  "b5_3_loathe": {
   "page": "05_dislike.html",
   "alt": "작화선생의 혐오 — 한 모금 마신 뒤 코에 주름이 잡히고 한쪽 입꼬리가 크게 당겨지며 눈이 가늘어진 얼굴",
-  "status": "pending"
+  "status": "done"
  },
  "b5_4_hate": {
   "page": "05_dislike.html",
   "alt": "무대 위 작화선생의 증오 연기 — 악역 망토를 두르고, 빛이 빠진 눈으로 한곳을 노려보며 얼굴 위쪽에 그늘이 내린 얼굴",
-  "status": "pending"
+  "status": "done"
  },
  "b6_1_mouth": {
   "page": "06_fear.html",
   "alt": "하루의 두 얼굴 — 입이 동그랗게 열린 놀람, 같은 눈에 입이 옆과 아래로 당겨지고 미간이 모인 두려움",
-  "status": "pending"
+  "status": "done"
  },
  "b6_2_timid": {
   "page": "06_fear.html",
   "alt": "모아의 겁 — 고개를 숙인 채 눈만 위로 올려 살피고, 어깨를 움츠리며 두 손을 가슴 앞에 모은 얼굴",
-  "status": "pending"
+  "status": "done"
  },
  "b6_3_hurry": {
   "page": "06_fear.html",
   "alt": "박사의 초조 — 땀 세 방울을 흘리며 손목시계를 보고 몸을 앞으로 기울인 채 시선이 흔들리는 얼굴",
-  "status": "pending"
+  "status": "done"
  },
  "b6_4_actors": {
   "page": "06_fear.html",
   "alt": "정전된 실험실의 다섯 배우 — 소리치는 하루, 굳어 버린 시아, 울먹이는 모아, 침착하려 애쓰는 작화선생, 허둥대는 박사",
-  "status": "pending"
+  "status": "done"
  },
  "b7_1_cam": {
   "page": "07_body_angle.html",
   "alt": "같은 얼굴, 다른 카메라 — 아래에서 올려다본 박사의 화(크고 무섭게), 위에서 내려다본 시아의 풀죽음(작고 약하게)",
-  "status": "pending"
+  "status": "done"
  },
  "b7_2_hair": {
   "page": "07_body_angle.html",
   "alt": "모아의 머리카락 세 가지 — 끝이 튀어 오른 즐거움, 곤두선 화, 처지고 그늘이 진 쓸쓸함",
-  "status": "pending"
+  "status": "done"
  },
  "b7_3_hand": {
   "page": "07_body_angle.html",
   "alt": "시아의 같은 얼굴, 다른 손 — 볼에 댄 손(쑥스러움), 입을 가린 손(놀람), 턱에 댄 손(곤란), 눈가를 누르는 손(슬픔)",
-  "status": "pending"
+  "status": "done"
  },
  "b7_4_body": {
   "page": "07_body_angle.html",
   "alt": "하루의 크게 웃음 네 단계 — 어깨가 들썩, 손뼉, 배를 잡고 허리를 굽힘, 웃다가 주저앉음",
-  "status": "pending"
+  "status": "done"
  },
  "b8_1_lines": {
   "page": "08_gemini_sheet.html",
   "alt": "지시문이 만든 차이 — 'irritated' 한 낱말로 만든 박사(격노에 가까움)와 여섯 줄로 만든 박사(참는 짜증)",
-  "status": "pending"
+  "status": "done"
  },
  "b8_2_level": {
   "page": "08_gemini_sheet.html",
   "alt": "하루의 기쁨 세기 2·5·8·10 — 오른쪽으로 갈수록 커지고, 10에서는 고개가 젖혀지고 손이 따라온다",
-  "status": "pending"
+  "status": "done"
  },
  "b8_4_lib": {
   "page": "08_gemini_sheet.html",
   "alt": "다섯 배우의 같은 표정 — B17 울음을 하루·시아·모아·작화선생·박사가 각자의 크기로 연기한 표정 카드 다섯 장",
-  "status": "pending"
+  "status": "done"
  },
  "m1_1a": {
   "page": "01_joy.html",
   "alt": "하루 — 입을 닫고 아래 눈꺼풀만 올린 조용한 미소(세기 2)",
-  "status": "pending"
+  "status": "done"
  },
  "m1_1b": {
   "page": "01_joy.html",
   "alt": "하루 — 같은 장면에서 세기만 9로 올린 얼굴",
-  "status": "pending"
+  "status": "done"
  },
  "m1_2a": {
   "page": "01_joy.html",
   "alt": "하루 — 칭찬을 받고 볼이 붉어진 채 시선을 피하며 손을 볼에 댄 쑥스러운 기쁨",
-  "status": "pending"
+  "status": "done"
  },
  "m1_2b": {
   "page": "01_joy.html",
   "alt": "하루 — 같은 얼굴에 턱을 들고 손을 허리에 올린 뿌듯한 자세",
-  "status": "pending"
+  "status": "done"
  },
  "m2_1a": {
   "page": "02_surprise.html",
   "alt": "모아 — 눈썹을 높이 올리고 작은 눈동자로 흰자가 드러난 깜짝 놀람",
-  "status": "pending"
+  "status": "done"
  },
  "m2_1b": {
   "page": "02_surprise.html",
   "alt": "모아 — 같은 장면에서 눈동자 크기 지시를 뺀 얼굴",
-  "status": "pending"
+  "status": "done"
  },
  "m2_2a": {
   "page": "02_surprise.html",
   "alt": "모아 — 하이라이트가 없는 빈 눈, 창백한 얼굴과 세로줄로 굳은 쇼크",
-  "status": "pending"
+  "status": "done"
  },
  "m2_2b": {
   "page": "02_surprise.html",
   "alt": "모아 — 같은 쇼크에 땀 두 방울을 더한 얼굴",
-  "status": "pending"
+  "status": "done"
  },
  "m3_1a": {
   "page": "03_anger.html",
   "alt": "박사 — 한쪽 눈썹·한쪽 입꼬리만 내리고 시선을 피한 짜증, 핏대 하나",
-  "status": "pending"
+  "status": "done"
  },
  "m3_1b": {
   "page": "03_anger.html",
   "alt": "박사 — 같은 장면에서 양쪽을 고르게 찡그린 얼굴",
-  "status": "pending"
+  "status": "done"
  },
  "m3_2a": {
   "page": "03_anger.html",
   "alt": "박사 — 얼굴은 그대로 두고 머리카락·김·핏대·주먹으로 키운 격노",
-  "status": "pending"
+  "status": "done"
  },
  "m3_2b": {
   "page": "03_anger.html",
   "alt": "박사 — 같은 격노를 얼굴 안에서만 키운 얼굴",
-  "status": "pending"
+  "status": "done"
  },
  "m4_1a": {
   "page": "04_sad.html",
   "alt": "시아 — 눈썹 머리만 올라간 八자, 입은 거의 그대로인 조용한 슬픔",
-  "status": "pending"
+  "status": "done"
  },
  "m4_1b": {
   "page": "04_sad.html",
   "alt": "시아 — 눈썹 대신 입꼬리만 내린 얼굴",
-  "status": "pending"
+  "status": "done"
  },
  "m4_2a": {
   "page": "04_sad.html",
   "alt": "시아 — 입술을 앙다물고 눈가와 볼이 붉어진 참는 슬픔",
-  "status": "pending"
+  "status": "done"
  },
  "m4_2b": {
   "page": "04_sad.html",
   "alt": "시아 — 같은 얼굴에 눈물 한 줄기만 흐르게 한 얼굴",
-  "status": "pending"
+  "status": "done"
  },
  "m5_1a": {
   "page": "05_dislike.html",
   "alt": "작화선생 — 정체 모를 음료에서 고개를 돌리고 몸을 뒤로 뺀 싫음",
-  "status": "pending"
+  "status": "done"
  },
  "m5_1b": {
   "page": "05_dislike.html",
   "alt": "작화선생 — 같은 얼굴로 음료를 향해 다가가 노려보는 자세",
-  "status": "pending"
+  "status": "done"
  },
  "m5_2a": {
   "page": "05_dislike.html",
   "alt": "작화선생 — 八자 눈썹에 억지 미소, 땀 한 방울, 볼을 긁는 곤란",
-  "status": "pending"
+  "status": "done"
  },
  "m5_2b": {
   "page": "05_dislike.html",
   "alt": "작화선생 — 같은 장면에서 눈썹만 편안하게 둔 얼굴",
-  "status": "pending"
+  "status": "done"
  },
  "m6_1a": {
   "page": "06_fear.html",
   "alt": "하루 — 미간이 모이고 입이 옆·아래로 당겨진 두려움",
-  "status": "pending"
+  "status": "done"
  },
  "m6_1b": {
   "page": "06_fear.html",
   "alt": "하루 — 같은 눈에 입만 동그랗게 연 얼굴",
-  "status": "pending"
+  "status": "done"
  },
  "m6_2a": {
   "page": "06_fear.html",
   "alt": "시아 — 같은 정전 장면에서 작게, 굳은 채 무서워하는 얼굴",
-  "status": "pending"
+  "status": "done"
  },
  "m6_2b": {
   "page": "06_fear.html",
   "alt": "시아 — 같은 장면에서 하루처럼 크게 비명을 지르는 얼굴",
-  "status": "pending"
+  "status": "done"
  },
  "m7_1a": {
   "page": "07_body_angle.html",
   "alt": "박사 — 아래에서 올려다본 화, 크고 위압적으로 보임",
-  "status": "pending"
+  "status": "done"
  },
  "m7_1b": {
   "page": "07_body_angle.html",
   "alt": "박사 — 같은 얼굴을 위에서 내려다본 구도",
-  "status": "pending"
+  "status": "done"
  },
  "m7_2a": {
   "page": "07_body_angle.html",
   "alt": "시아 — 미소에 손을 볼에 댄 쑥스러운 얼굴",
-  "status": "pending"
+  "status": "done"
  },
  "m7_2b": {
   "page": "07_body_angle.html",
   "alt": "시아 — 같은 얼굴에 손으로 입을 가린 얼굴",
-  "status": "pending"
+  "status": "done"
  },
  "m8_1a": {
   "page": "08_gemini_sheet.html",
   "alt": "박사 — 여섯 줄 지시문으로 만든 참는 짜증",
-  "status": "pending"
+  "status": "done"
  },
  "m8_1b": {
   "page": "08_gemini_sheet.html",
   "alt": "박사 — 'irritated professor' 한 낱말로 만든 얼굴",
-  "status": "pending"
+  "status": "redo"
  },
  "m8_2a": {
   "page": "08_gemini_sheet.html",
   "alt": "작화선생 — 입술을 다물고 눈이 젖은, 작화선생다운 울음 카드",
-  "status": "pending"
+  "status": "done"
  },
  "m8_2b": {
   "page": "08_gemini_sheet.html",
   "alt": "작화선생 — 같은 카드에서 하루처럼 크게 우는 얼굴",
-  "status": "pending"
+  "status": "done"
  },
  "f1_fail": {
   "page": "09_failure_lab.html",
   "alt": "하루 — 눈을 감고 입을 크게 벌려 소리 내어 웃는 얼굴(의도적 실패)",
-  "status": "pending"
+  "status": "done"
  },
  "f1_fixed": {
   "page": "09_failure_lab.html",
   "alt": "하루 — 입을 닫고 아래 눈꺼풀만 살짝 올린 조용한 미소",
-  "status": "pending"
+  "status": "done"
  },
  "f2_fail": {
   "page": "09_failure_lab.html",
   "alt": "모아 — 눈을 크게 뜨고 입을 벌렸지만 눈에 하이라이트가 그대로이고 얼굴색도 평소인 얼굴(의도적 실패)",
-  "status": "pending"
+  "status": "done"
  },
  "f2_fixed": {
   "page": "09_failure_lab.html",
   "alt": "모아 — 하이라이트가 없는 빈 눈, 창백한 얼굴, 이마의 푸른 세로줄로 굳은 쇼크",
-  "status": "pending"
+  "status": "done"
  },
  "f3_fail": {
   "page": "09_failure_lab.html",
   "alt": "박사 — 입을 크게 벌려 소리치고 머리 위로 김이 나는 얼굴(의도적 실패)",
-  "status": "pending"
+  "status": "done"
  },
  "f3_fixed": {
   "page": "09_failure_lab.html",
   "alt": "박사 — 한쪽 눈썹과 한쪽 입꼬리만 내리고 시선을 피하며 핏대 하나로 참는 짜증",
-  "status": "pending"
+  "status": "done"
  },
  "f4_fail": {
   "page": "09_failure_lab.html",
   "alt": "시아 — 고개를 푹 숙이고 발밑을 보는 얼굴(의도적 실패)",
-  "status": "pending"
+  "status": "done"
  },
  "f4_fixed": {
   "page": "09_failure_lab.html",
   "alt": "시아 — 창가에서 먼 곳을 바라보는 쓸쓸한 옆얼굴, 눈에 작은 하이라이트",
-  "status": "pending"
+  "status": "done"
  },
  "f5_fail": {
   "page": "09_failure_lab.html",
   "alt": "작화선생 — 눈썹이 편안하고 입꼬리가 올라간 밝은 미소(의도적 실패)",
-  "status": "pending"
+  "status": "done"
  },
  "f5_fixed": {
   "page": "09_failure_lab.html",
   "alt": "작화선생 — 八자 눈썹에 억지 미소, 땀 한 방울, 손가락으로 볼을 긁는 곤란",
-  "status": "pending"
+  "status": "done"
  },
  "f6_fail": {
   "page": "09_failure_lab.html",
   "alt": "작화선생 — 미간을 모으고 정면을 노려보는 화난 얼굴(의도적 실패)",
-  "status": "pending"
+  "status": "done"
  },
  "f6_fixed": {
   "page": "09_failure_lab.html",
   "alt": "작화선생 — 코에 주름, 한쪽 입꼬리가 당겨지고 고개를 돌린 혐오",
-  "status": "pending"
+  "status": "done"
  },
  "f7_fail": {
   "page": "09_failure_lab.html",
   "alt": "하루 — 눈썹을 넓게 올리고 입이 동그랗게 열린 얼굴(의도적 실패)",
-  "status": "pending"
+  "status": "done"
  },
  "f7_fixed": {
   "page": "09_failure_lab.html",
   "alt": "하루 — 미간이 모이고 입이 옆과 아래로 당겨진 공포",
-  "status": "pending"
+  "status": "done"
  },
  "f8_fail": {
   "page": "09_failure_lab.html",
