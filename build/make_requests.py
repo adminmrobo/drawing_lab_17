@@ -20,7 +20,7 @@ RATE = ("All characters are adults (women in their twenties unless stated; the D
         "No school uniforms or school clothing.\n"
         "Not resembling any real person or famous character; no text, letters, numbers or logos in the image.")
 ANI = "Art style: high-quality anime illustration, clean confident lineart, soft two-tone cel shading, gentle colors, natural adult proportions. Match the attached character reference images exactly (face shape, hair, colors, accessories)."
-PIX = ("Art style (required): 16-bit RPG pixel art with clearly visible square pixels, limited palette, bold dark outline, 2–3 tone shading; no smooth gradients, no painterly, vector or 3D look. "
+PIX = ("Art style (required): TRUE low-resolution 16-bit RPG pixel art, as if drawn on a 384x216 pixel grid and enlarged with nearest-neighbour scaling: every edge stair-stepped, no anti-aliasing, limited 32-colour palette, bold dark 1-pixel outline, flat 2–3 tone shading; NOT an anime illustration with pixelated edges, no smooth gradients, no painterly, vector or 3D look. Sprites about 5 heads tall with adult faces. "
        "Match the characters' colors and features in the attached references, drawn in this pixel style (the last attached image is a pixel-art style reference only). Bright daytime laboratory stage, clean white walls, light lavender, mint and pink accents.")
 SAFE = "Composition: every face and hand inside the central safe area (12% margin left and right, 10% top, 18% bottom); no text anywhere."
 
@@ -61,7 +61,7 @@ ATTACH = lambda k: att_ko(PROMPTS[k]["refs"])
 
 # ---------------- 표지 11 (픽셀)
 COV = [
- (0, "cover_index", "lab stage of emotions: the five actors (Haru, Sia, Moa, the Drawing Teacher, the Professor) each show a different emotion on a small theater stage inside the lab; AbaBot holds a megaphone and the Fruit Fly holds a script as emotion coaches; three silhouette helpers hold a camera, a mirror and a fan", ["haru", "sia", "moa", "teacher", "doctor", "bot", "fly"]),
+ (0, "cover_index", "lab stage of emotions: the five actors (Haru, Sia, Moa, the Drawing Teacher, the Professor) each show a different emotion on a small theater stage inside the lab; AbaBot holds a megaphone and the Fruit Fly holds a script as emotion coaches; three silhouette helpers hold a camera, a mirror and a fan", ["haru", "sia", "moa", "teacher", "doctor", "bot", "fly", "x"]),
  (1, "cover_01", "Haru beams with joy at a successful experiment on the lab stage; AbaBot shouts through a megaphone, the Fruit Fly reads a script", ["haru", "bot", "fly"]),
  (2, "cover_02", "Moa jumps back, startled by a toy popping out of a jack-in-the-box that AbaBot holds; the Fruit Fly watches", ["moa", "bot", "fly"]),
  (3, "cover_03", "the Professor glares with brows lowered at AbaBot, who has knocked over lab equipment; the Fruit Fly hides behind a beaker", ["doctor", "bot", "fly"]),
@@ -74,8 +74,10 @@ COV = [
  (10, "cover_10", "a practice stage with four workbenches (mirror table, guessing board, prompt workshop, diagnosis desk); Moa, the Professor, the Fruit Fly and AbaBot practise together", ["moa", "doctor", "fly", "bot"]),
 ]
 for no, key, scene, chars in COV:
+    if "moa" in chars:
+        scene += "; Moa's long maid skirt stays down below the knees, no skirt flip, legs not shown above the knee"
     lines = [f"Website top cover illustration, wide 16:9.", PIX, f"Scene: {scene}.", "Characters: " + "; ".join(who(c, False) for c in chars) + ".", SAFE, "No text, letters, numbers or logos anywhere in the image.", RATE]
-    add(key, PAGE[no], f"{no}부 표지" if no else "목차 표지", f"픽셀 표지 — {key}", "\n".join(lines), "16:9", refs_for(chars, full=False)[:9] + ["refs/pixel_style_ref.png"], "1_cover_body")
+    add(key, PAGE[no], f"{no}부 표지" if no else "목차 표지", f"픽셀 표지 — {key}", "\n".join(lines), "16:9", refs_for(chars, full=False)[:11] + ["refs/pixel_style_ref.png"], "1_cover_body")
 
 # ---------------- 본문 그림 (단계마다)
 for P in PARTS:
@@ -200,6 +202,31 @@ python gemini_images.py --model gemini-3.1-flash-image   :: 빠르고 싼 모델
 모든 요청문 끝에 기준선(성인·방송 수준·학교 옷 없음·글자 없음)이 붙어 있습니다. 참고 쪽의 어린 인물·학교 옷은 성인 배우와 연구실 옷차림으로 바꾸도록 적었습니다.
 """
 
+GPT_SIZE = {"16:9": "1536x1024", "2:3": "1024x1536", "3:4": "1024x1536", "1:1": "1024x1024"}
+def pack_gpt(zp, src_pages, refs_dir, scripts):
+    jobs = [dict(key=k, size=GPT_SIZE[v["aspect"]], refs=v["refs"], prompt=v["prompt"].replace("vertical 3:4", "vertical 2:3"), page=v["page"], part=v["part"], alt=v["alt"]) for k, v in PROMPTS.items()]
+    need = sorted({r for j in jobs for r in j["refs"] if r.startswith("refs/")})
+    with zipfile.ZipFile(zp, "w", zipfile.ZIP_DEFLATED) as z:
+        z.writestr("jobs.jsonl", "".join(json.dumps(j, ensure_ascii=False) + "\n" for j in jobs))
+        for sc in scripts:
+            z.write(sc, os.path.basename(sc))
+        for r in need:
+            n = r[5:]
+            z.write(os.path.join(src_pages, n[6:]) if n.startswith("pages/") else os.path.join(refs_dir, n), r)
+        z.writestr("README.md", README_GPT.format(title=TITLE, n=len(jobs)))
+    return len(jobs)
+README_GPT = """# {title} · GPT 작업 꾸러미 ({n}장)
+```bat
+pip install -U openai pillow
+set OPENAI_API_KEY=여기에_키
+python gpt_images.py --dry-run
+python gpt_images.py --limit 2
+python gpt_images.py              :: 이미 만든 그림은 건너뜀
+python gpt_images.py --only cover_   :: 표지만 / --only cv 컨버팅만
+```
+결과 out 폴더와 log.csv를 zip으로 보내 주세요. 참고 쪽(refs/pages)은 저장소에 올리지 않습니다.
+"""
+
 if __name__ == "__main__":
     print("prompts", len(PROMPTS))
     from collections import Counter
@@ -208,5 +235,8 @@ if __name__ == "__main__":
         D = "/home/claude/work/pack"
         made = pack(os.path.join(D, "zips"), os.path.join(D, "pages"), os.path.join(D, "refs"), os.path.join(D, "refs"),
                     [os.path.join(D, "gemini_images.py"), os.path.join(D, "contact_sheet.py"), os.path.join(D, "import_images.py")])
+        GG = "/root/.claude/skills/synced/5c4cdcbd-c458-458b-abad-45cd67676395_f15a0a16-6ee9-44d8-9ec7-5b168737f051/gpt-image-guide/scripts/gpt_images.py"
+        zg = os.path.join(D, "one", TITLE + "_GPT작업_전체_242장.zip")
+        print("gpt", pack_gpt(zg, os.path.join(D, "pages"), os.path.join(D, "refs"), [GG, os.path.join(D, "contact_sheet.py"), os.path.join(D, "import_images.py")]), round(os.path.getsize(zg) / 1e6, 1), "MB")
         for zp, n in made:
             print(os.path.basename(zp), n, round(os.path.getsize(zp) / 1e6, 1), "MB")
