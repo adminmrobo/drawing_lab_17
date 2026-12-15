@@ -54,7 +54,7 @@ ABBR = [("기본 표정", "기쁨·놀람·분노·슬픔·싫음·두려움 여
         ("로 앵글·하이 앵글", "아래에서 올려다보는 카메라와 위에서 내려다보는 카메라(7부)"),
         ("감정 지시문 여섯 줄", "감정 이름 · 세기 · 눈썹과 눈 · 입과 기호 · 몸과 각도 · 인물 고정값(8부). 9부 점검표와 순서가 같다"),
         ("컨버팅", "참고한 작법서 쪽의 배치·각도·표정만 가져와, 인물은 연구실 배우로 새로 그리는 일. 원래 그림·글은 옮기지 않는다"),
-        ("제미나이(Nano Banana)", "구글의 이미지 생성 모델. 이 편의 그림은 제미나이로 만든다"),
+        ("제미나이(Nano Banana)", "구글의 이미지 생성 모델. 8부에서 감정 지시문을 건네는 법을 익힌다(같은 여섯 줄을 GPT 이미지에도 쓴다)"),
         ("B01~B26", "기본 표정 26에 붙인 번호. 표정 라이브러리의 파일 이름에 쓴다(8부)")]
 
 K = []
@@ -307,8 +307,8 @@ def make_section(P):
     if not tasks:
         return ""
     refs = " · ".join(f'<a href="assets/refs/{f}" download>{f.replace(".png", "")}</a>' for f in REFS_DL)
-    out = f"""<section class="room" id="make"><div class="wrap"><div class="roomno">{P['no']}부 · 직접 만들기</div><h2>제미나이로 직접 만들어 보기</h2>
-<div class="box"><p>이 부에서 배운 원리를 제미나이(Gemini 앱의 이미지 만들기, 또는 Nano Banana API)로 직접 확인합니다. <b>A</b>는 이 페이지 그림을 만드는 감정 지시문 여섯 줄, <b>B</b>는 원리를 하나 빼거나 바꾼 비교 문장입니다.</p>
+    out = f"""<section class="room" id="make"><div class="wrap"><div class="roomno">{P['no']}부 · 직접 만들기</div><h2>그림 AI로 직접 만들어 보기</h2>
+<div class="box"><p>이 부에서 배운 원리를 그림 AI(이 편의 그림은 GPT 이미지로 만들었고, 제미나이 등 다른 도구에도 같은 문장을 쓸 수 있습니다)로 직접 확인합니다. <b>A</b>는 이 페이지 그림을 만드는 감정 지시문 여섯 줄, <b>B</b>는 원리를 하나 빼거나 바꾼 비교 문장입니다.</p>
 <ol style="margin:6px 0 0;padding-left:20px"><li>새 대화를 열고 '첨부'에 적힌 배우의 참고 그림(얼굴·전신)을 올립니다.</li><li>A를 붙여 넣어 만들고, 확인표로 결과를 점검합니다.</li><li>B는 <b>같은 대화</b>에서 A 결과에 이어 붙입니다(마지막 줄 'Same image. Change only'). 차이가 약하면 새 대화에서 B 전체를 넣어 처음부터 만듭니다.</li><li>결과는 매번 다릅니다. 확인표가 맞으면 성공입니다.</li></ol>
 <p class="hint" style="margin-top:8px">참고 그림 내려받기: {refs}</p></div>"""
     for i, t in enumerate(tasks, 1):
@@ -317,7 +317,7 @@ def make_section(P):
         chk = "".join(f'<li>{E(c)}' + (f' <a href="{l}">원리 보기</a>' if l else "") + "</li>" for c, l in t["check"])
         out += f"""<div class="failcard" id="make{i}"><h3>실습 {i} · {E(t['title'])}</h3><p>{E(t['goal'])}</p>
 <div class="pair"><div class="promptbox"><b>A — 감정 지시문 여섯 줄</b><p class="hint">첨부: {E(ATTACH(t['key']))}</p><pre>{E(A)}</pre><button type="button" class="btn copy">복사하기</button></div>
-<div>{art(t['key'], alt, "2/3", "A 결과 — 제미나이로 만든 그림", cls="tall")}</div></div>
+<div>{art(t['key'], alt, "2/3", "A 결과 — GPT 이미지로 만든 그림", cls="tall")}</div></div>
 <div class="pair"><div class="promptbox"><b>{E(t['b_title'])}</b><p class="hint">같은 대화에서 A 결과에 이어서</p><pre>{E(B)}</pre><button type="button" class="btn copy">복사하기</button></div><div>{art(t['b_key'], balt, "2/3", "B 결과", cls="tall")}</div></div>
 <h4>결과에서 확인할 것</h4><ol>{chk}</ol>{resbox(MAKE_RES.get(t['key']))}</div>"""
     if not any(t['key'] in MAKE_RES for t in tasks):
@@ -331,13 +331,13 @@ def conv_section(P):
     cards = ""
     for c in cs:
         a1 = PROMPTS[c["k1"]]["alt"]
-        f1 = art(c["k1"], a1, "3/4", f"컷1 · 참고 쪽 {c['n']} 배치 그대로")
-        f2 = art(c["k2"], PROMPTS[c["k2"]]["alt"], "1/1", "컷2 · 표정 카드") if c["k2"] else ""
+        f1 = art(c["k1"], a1, "3/4", f"컷1 · 참고 쪽 {c['n']} 배치 그대로").replace(' loading="lazy"', ' width="600" height="900" loading="lazy"')
+        f2 = art(c["k2"], PROMPTS[c["k2"]]["alt"], "1/1", "컷2 · 표정 카드").replace(' loading="lazy"', ' width="900" height="900" loading="lazy"') if c["k2"] else ""
         cards += f'<div class="cvcard" id="cv{c["n"]:02d}"><h4>{E(c["item"])} <small class="muted">· {E(c["kind"])} · 참고 쪽 {c["n"]}</small></h4><div class="pair2">{f1}<div>{f2}</div></div></div>'
     who = {1: "하루", 2: "모아", 3: "박사", 4: "시아", 5: "작화선생", 6: "다섯 배우(돌아가며)", 7: "모아·박사·하루·시아"}[P["no"]]
     return f"""<section class="room" id="conv"><div class="wrap"><div class="roomno">{P['no']}부 · 컨버팅 갤러리</div><h2>작법서 쪽을 우리 배우로 — {len(cs)}쪽 컨버팅</h2>
 <div class="box"><p>참고한 표정 작법서의 {CAT_KO[cs[0]['cat']] if P['no'] != 7 else '몸 쓰기(TECHNIQUE)'} 쪽 {len(cs)}장을 배우 <b>{who}</b>(으)로 다시 그렸습니다. <b>컷1</b>은 쪽의 배치·머리 각도(정면·비스듬·옆·아래에서·위에서)·표정을 그대로 두고 인물만 바꾼 그림, <b>컷2</b>는 그 쪽의 가장 큰 얼굴을 표정 카드 한 장으로 옮긴 그림입니다. 아이디어 모음 쪽은 다섯 배우가 나눠 맡습니다.</p>
-<p class="hint">원래 쪽의 그림·글·도식은 싣지 않습니다. 글자·화살표·설명은 모두 지우고, 어린 인물과 학교 옷은 성인 배우와 연구실 옷으로 바꿨습니다. 그림은 제미나이로 만들며, 오기 전에는 '그림 준비 중' 자리로 둡니다.</p></div>
+<p class="hint">원래 쪽의 그림·글·도식은 싣지 않습니다. 글자·화살표·설명은 모두 지우고, 어린 인물과 학교 옷은 성인 배우와 연구실 옷으로 바꿨습니다. 그림은 GPT 이미지로 만들었고, 요청과 다르게 나온 카드는 설명에 그대로 적었습니다.</p></div>
 <div class="cvgrid">{cards}</div></div></section>"""
 
 FLOW = [
@@ -412,14 +412,14 @@ def build_index():
     ncv = sum(len(v) for v in CONV_BY_PART.values())
     s += f"""<header class="hero"><div class="wrap"><span class="kicker">연구실 특별편 · 그리기와 렌더링 · 열일곱 번째 편</span>
 <h1>구조 먼저 그리기 연구실 17<br>감정 지도 편 — 배우가 연기하고, 감독이 지도하고, 도우미가 맞춘다</h1>
-<p class="lead">13편에서 같은 작법서의 장면 표정과 풍부한 표정을 다뤘다면, 이번에는 그 바탕인 <b>기본 표정 26가지</b>입니다. 기쁨·놀람·분노·슬픔·싫음·두려움 여섯 계열을 다섯 배우(하루·모아·박사·시아·작화선생)가 연기하고, <b>주판봇과 초파리</b>가 감정을 지도하고, <b>X1·X2·X3</b>이 얼굴 위·얼굴 아래와 기호·몸과 각도를 맞춥니다. 그림은 <b>구글 제미나이</b>로 만들고, 참고한 작법서의 쪽 {ncv}장을 모두 우리 배우로 <b>컨버팅</b>합니다.</p>
+<p class="lead">13편에서 같은 작법서의 장면 표정과 풍부한 표정을 다뤘다면, 이번에는 그 바탕인 <b>기본 표정 26가지</b>입니다. 기쁨·놀람·분노·슬픔·싫음·두려움 여섯 계열을 다섯 배우(하루·모아·박사·시아·작화선생)가 연기하고, <b>주판봇과 초파리</b>가 감정을 지도하고, <b>X1·X2·X3</b>이 얼굴 위·얼굴 아래와 기호·몸과 각도를 맞춥니다. 그림은 <b>GPT 이미지</b>로 만들었고, 참고한 작법서의 쪽 {ncv}장을 모두 우리 배우로 <b>컨버팅</b>합니다.</p>
 <p class="byline">글 · 안상선 ((주)M-Robo 대표) · <a href="{AUTHOR_URL}">저자 소개</a> · {DATE} · {VER}</p></div></header>
 <section><div class="wrap">{three("기본 표정 26가지를 크기(세기)·결·까닭·흐름으로 나눠 연기를 지도하고, 얼굴 밖(카메라·머리카락·손·몸)으로 감정을 키우고, 제미나이에게 감정 지시문 여섯 줄로 건네는 방법을 배웁니다.", "기본 표정은 모든 표정의 바탕입니다. 크기와 결을 나누지 못하면 미소와 웃음, 놀람과 두려움, 싫음과 분노가 한 얼굴이 되고, 여러 캐릭터가 같은 얼굴로 연기합니다.", "캐릭터 표정 시트와 표정 라이브러리, 웹툰·애니메이션의 반응 컷, 제미나이 등 그림 AI에게 표정을 요청하는 문장에 씁니다.", ABBR)}</div></section>
 <section id="howto"><div class="wrap"><h2>읽는 순서와 시간</h2><div class="box"><ul style="margin:0;padding-left:20px">
 <li><b>처음부터 차례로</b>(권장): 부마다 실험을 눌러 보며 25~35분, 전체 5시간 안팎입니다. 1관(1~3부) → 2관(4~6부) → 3관(7~9부) → 10부 실전 연습장.</li>
 <li><b>앞 편을 안 봤다면</b>: 바로 읽어도 됩니다. 낱말은 다시 설명합니다. 세기 엔진은 <a href="{EMO_SITE}">08 감정 세기 편</a>, 장면 표정은 <a href="{SCENE_SITE}">13 장면·풍부한 표정 편</a>, 카메라 각도는 <a href="{CAM_SITE}">15 카메라 앵글 편</a>, 빛·확산 모델 기초는 <a href="{FIRST_SITE}">구조 먼저 보는 캐릭터 그리기 연구실</a>에 있습니다.</li>
 <li><b>제미나이 그림이 급하다면</b>: 8부(여섯 줄) → 9부(진단) → 10부 공방, 막히는 표정은 1~6부의 해당 단계로 되짚어 보세요.</li>
-<li>1~7부 끝에는 <b>컨버팅 갤러리</b>(작법서 쪽을 우리 배우로 다시 그린 그림)가, 1~8부에는 <b>제미나이로 직접 만들어 보기</b> 두 개가 있습니다. 그림이 오기 전에는 '그림 준비 중' 자리로 둡니다.</li>
+<li>1~7부 끝에는 <b>컨버팅 갤러리</b>(작법서 쪽을 우리 배우로 다시 그린 그림)가, 1~8부에는 <b>그림 AI로 직접 만들어 보기</b> 두 개가 있습니다. </li>
 <li>각 부 끝의 <b>채점</b>은 도우미 셋이 맡은 곳(얼굴 위·얼굴 아래와 기호·몸과 각도)을 매긴 이야기 속 예시 점수입니다.</li></ul></div></div></section>
 <section id="grid"><div class="wrap"><h2>감정 지도 — 기본 표정 여섯 계열 26가지</h2>
 <p class="muted">실험 얼굴 하나에 눈썹·눈·입과 기호만 바꿔 그린 26가지 표정입니다. 얼굴을 누르면 이름과 배우는 부가 나옵니다.</p>
@@ -446,7 +446,7 @@ def build_index():
 <p>『デジタルイラストの「表情」描き方事典』(NextCreator編集部, SBクリエイティブ, 2017)의 Part 1 「基本の表情」을 참고해 원리를 정리했습니다. 여섯 계열의 기본 쪽(정면 크게 + 여러 각도, 데포르메, 표정의 흐름), 상황별 쪽, 바리에이션, TECHNIQUE(머리카락·어깨·몸의 부품·손), COLUMN(미소와 웃음, 성격과 표정, 놀람에서 분노로, 처진 눈의 분노, 무기력)의 원리만 가져와 연구실 배우와 직접 움직이는 실험으로 새로 만들었습니다. 책의 그림·문장·도식·구성은 옮기지 않았습니다.</p>
 <p>참고 쪽 {ncv}장(표지와 표제지 2장 제외)은 배치·머리 각도·표정만 가져와 연구실 배우로 새로 그리는 컨버팅 요청으로 만들었습니다. 컨버팅 그림에는 원래 쪽의 글자·화살표·인물을 남기지 않고, 어린 인물과 학교 옷은 성인 배우와 연구실 옷차림으로 바꿉니다. 참고 쪽 그림은 사이트와 저장소에 싣지 않습니다.</p>
 <p>기쁨 단계 점수·흰자 몫·분노 점수·八자 기울기·울음 점수·비대칭·배우 배율·몸 부위 수·세기 식은 이 편이 원리를 보이려고 만든 예시 모형입니다.</p>
-<p>그림은 모두 {len(PROMPTS)}장(표지 11장은 16비트 RPG 픽셀풍, 본문·직접 만들기·실패·컨버팅 그림은 애니풍)을 구글 제미나이(Nano Banana)로 만들어 싣습니다. 지금은 표지·본문·직접 만들기·실패 그림 88장(제미나이 첫 실행)이 들어왔고, 컨버팅 152장과 실패 8번 두 장은 '그림 준비 중' 자리로 둡니다. 요청과 다르게 나온 그림은 설명과 '실제 결과'에 그대로 적었습니다. 표정 카드는 <a href="{CHARSITE}">fruitfly-lab-expressions</a>에 B 번호로 더할 예정입니다.</p></div></section>
+<p>그림은 모두 {len(PROMPTS)}장(표지 11장은 16비트 RPG 픽셀풍, 본문·직접 만들기·실패·컨버팅 그림은 애니풍)을 GPT 이미지로 만들어 실었습니다. 제미나이(Nano Banana Pro)로 먼저 시험했지만 픽셀 표지와 캐릭터 고정값이 기준에 못 미쳐 모두 GPT 그림으로 바꿨습니다. 요청과 다르게 나온 그림은 설명과 '실제 결과'에 그대로 적었습니다. 표정 카드는 <a href="{CHARSITE}">fruitfly-lab-expressions</a>에 B 번호로 더할 예정입니다.</p></div></section>
 """
     s += kg_block("index", [P["file"] for P in PARTS] + ["practice/index.html", "practice/sheet.html"])
     s += footer()
