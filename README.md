@@ -32,7 +32,7 @@
 | 3 실패와 고친 그림 | 16 |
 | 4a·4b·4c 컨버팅(컷1 쪽 배치 79 + 컷2 표정 카드 73) | 152 |
 
-요청문 원본은 `build/make_requests.py`, 전체 목록은 `docs/gemini_jobs_all.jsonl`. 그림이 오기 전에는 페이지에 '그림 준비 중' 자리로 둡니다. 표정 카드는 fruitfly-lab-expressions에 B 번호로 더할 예정입니다.
+요청문 원본은 `build/make_requests.py`, 전체 목록은 `docs/gemini_jobs_all.jsonl`. 컨버팅 그림 152장은 [fruitfly-lab-expressions 갤러리 가져오기](https://adminmrobo.github.io/fruitfly-lab-expressions/gallery_import.html)에 GX-E070~GX-E221로 더했습니다.
 
 ## 빌드와 점검
 ```
