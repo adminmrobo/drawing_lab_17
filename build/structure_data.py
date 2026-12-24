@@ -54,7 +54,7 @@ dict(id="shock",key="st17_shock",img="b2_3_shock",name="충격 — 이마에 세
  to="하루로 옮기기",who=HARU+HOOD,ref="haru_anime_base.png",fr=UP,why="남색 앞머리 줄이 있는 하루에게서 세로 그늘이 구별되는지 봅니다."),
 dict(id="rage",key="st17_rage",img="b3_3_rage",name="격노 — 주먹과 김이 함께 나온다",lead="얼굴, 주먹, 기호가 모두 같은 말을 합니다.",**{"from":("03_anger.html","3부")},
  s=s2,n=[("눈썹 기울기",br((185,265),(280,300)),"눈에 닿을 만큼 내려옵니다."),("입의 높이 ÷ 얼굴 높이",f"{eh(RM)/(500-60)*100:.0f}%",""),("손","두 주먹","화면 아래 양쪽 끝입니다."),("기호","화난 표시 하나, 김 두 덩이","")],
- pr=[("얼굴","눈썹이 눈을 누르고 입을 크게 벌립니다.","Face: thick brows pressed onto the glasses in a steep V, huge shouting mouth with both rows of teeth."),("손","두 주먹을 앞으로 쥡니다.","Hands: both fists clenched and raised in front of the lower chest, left and right at the bottom edges of the picture."),("기호","머리 양옆으로 김을 뿜습니다.","Symbols: one red anger mark on the viewer's right of the forehead, two small white steam puffs beside the head.")],
+ pr=[("얼굴","눈썹이 눈을 누르고 입을 크게 벌립니다.","Face: brows pressed down onto the eyes in a steep V, huge shouting mouth with both rows of teeth."),("손","두 주먹을 앞으로 쥡니다.","Hands: both fists clenched and raised in front of the lower chest, left and right at the bottom edges of the picture."),("기호","머리 양옆으로 김을 뿜습니다.","Symbols: one red anger mark on the viewer's right of the forehead, two small white steam puffs beside the head.")],
  fix=("몸이 정면으로 곧아 덤벼드는 힘이 조금 약합니다.","The shoulders are hunched and the upper body leans forward toward the viewer."),
  to="작화선생으로 옮기기",who=TEA+", wearing a gray button-up shirt",ref="teacher_sheet.png",fr=UP,why="늘 차분한 인물에게 같은 구조를 옮겨도 격노로 읽히는지 봅니다."),
 dict(id="trouble",key="st17_trouble",img="b5_2_trouble",name="곤란 — 볼을 긁는 손",lead="웃는 입에 걱정하는 눈썹, 그리고 볼을 긁는 손이 더해집니다.",**{"from":("05_dislike.html","5부")},
