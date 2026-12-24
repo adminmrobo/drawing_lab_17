@@ -26,7 +26,7 @@ def br(a,b): return f"{abs(math.degrees(math.atan2(b[1]-a[1],b[0]-a[0]))):.0f}°
 CLOSE="Framing: close-up portrait, the head fills most of the picture, cropped at the upper chest; not a full-body picture."
 UP="Framing: upper body from the top of the head to the waist, the figure fills the picture; not a full-body picture."
 FULL="Framing: full body, head to toe inside the frame, front view."
-FACE_EN="It is a facial expression map: red lines = eyebrows, blue shapes = eyes with filled blue irises, orange shape = mouth, golden dots = sweat drops, golden lines = tears, magenta lines = symbols such as blush, gloom or trembling, golden arrow = gaze direction, green = glasses, yellow = the character's right arm and hand, red limb with dots = left arm and hand, teal = face center and eye level, gray = outlines."
+FACE_EN="It is a facial expression map: red lines = eyebrows, blue shapes = eyes with filled blue irises, orange shape = mouth, golden dots = sweat drops, golden lines = tears, magenta lines = symbols such as blush, gloom or trembling, golden arrow = gaze direction, yellow = the character's right arm and hand, red limb with dots = left arm and hand, teal = face center and eye level, gray = outlines."
 META = dict(repo="drawing_lab_17", series="구조 먼저 그리기 연구실 17 · 감정 지도 편", short="감정 지도 편", h1="구조 분해 — 얼굴 밖에서도 감정을 꺼낸다",
  desc="완성 그림 6장에서 표정과 함께 손, 시선, 기호를 꺼내고, 그 구조를 문장으로 옮겨 다시 만듭니다.",
  lead="비슷한 표정도 손을 어디에 두느냐, 어떤 기호를 더하느냐에 따라 뜻이 갈립니다. 얼굴과 얼굴 밖을 함께 꺼내 봅니다.",
@@ -78,3 +78,8 @@ dict(id="hurry",key="st17_hurry",img="b6_3_hurry",name="조급 — 시계와 눈
  fix=("몸이 서 있어 뛰어나가는 느낌이 부족합니다.","The upper body leans to the viewer's right, clothes and hair swinging the other way."),
  to="하루로 옮기기",who=HARU+HOOD,ref="haru_anime_base.png",fr=UP,why="몸을 기울이면 조급함이 더 살아나는지 봅니다."),
 ]
+
+# 결과
+for _i in ITEMS:
+    if _i["id"] in ['rage', 'hurry']: _i["g"] = [x for x in _i["s"] if not (x[0] == "path" and x[2] == "T" and x[3] == 5)]  # 안경 없는 인물로 옮기므로 안경 선을 뺀다
+    if _i["id"] == "hurry": _i["guide_en"] = META["guide_en"] + " The green rectangle = a wristwatch."
