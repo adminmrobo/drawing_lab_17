@@ -503,6 +503,3 @@ python3 build/check_missions.py  # 연습장 미션 판정 (로컬 서버 8765)
 python3 build/make_requests.py --pack   # 제미나이 작업 꾸러미(참고 쪽 포함, 저장소 밖)
 ```
 Mức độ: theo tiêu chuẩn chung của dự án (đến mức phát sóng · mọi nhân vật đều là người trưởng thành). Tên, thiết lập và hình vẽ nhân vật không được dùng nếu không có sự cho phép của tác giả Ahn Sangsun.
-
-## 구조 분해 페이지
-완성 그림 6장을 구조로 분해해 겹쳐 보고, 프롬프트로 옮겨 다시 만드는 페이지: `structure.html` (`python3 build/structure_page.py`로 생성, `build.py`를 다시 돌린 뒤에는 이 파일도 다시 실행)
