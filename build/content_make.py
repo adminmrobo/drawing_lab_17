@@ -56,7 +56,7 @@ T(5, 1, "teacher", "물러나는 싫음", "몸을 빼는 싫음(A)과, 다가가
   "작화선생 — 정체 모를 음료에서 고개를 돌리고 몸을 뒤로 뺀 싫음",
   ("dislike (dislike family)", "5 out of 10", "brows only slightly lowered, eyes glancing away from the drink", "mouth slightly twisted to one side; no symbols", "upper body leaning back, head turned away from a beaker of green drink held out to her"),
   "B — 방향 바꾸기", "작화선생 — 같은 얼굴로 음료를 향해 다가가 노려보는 자세", "Body and angle: leaning TOWARD the beaker, staring straight at it",
-  [("A가 물러나는 몸인가", "#s1"), ("B는 분노 쪽으로 읽히나", "#s1"), ("30대 후반의 성인으로 보이나", None)])
+  [("A가 물러나는 몸인가", "#s1"), ("B는 분노 쪽으로 읽히나", "#s1"), ("20대 후반의 성인으로 보이나", None)])
 T(5, 2, "teacher", "곤란의 엇갈림", "八자 눈썹에 억지 미소(A)와, 눈썹을 편안하게 바꾼 B를 비교합니다.",
   "작화선생 — 八자 눈썹에 억지 미소, 땀 한 방울, 볼을 긁는 곤란",
   ("trouble (dislike family)", "5 out of 10", "inner brows raised and drawn together", "a small forced polite smile, ONLY one sweat drop", "upper body, scratching her cheek with one finger, holding a tall stack of sketchbooks"),
@@ -91,4 +91,4 @@ T(8, 2, "teacher", "라이브러리 카드", "작화선생의 B17 울음 카드(
   "작화선생 — 입술을 다물고 눈이 젖은, 작화선생다운 울음 카드",
   ("crying (sadness family), the Drawing Teacher's restrained way", "7 out of 10, shown at 0.8 because she is calm", "brows slanted, eyes moist", "lips pressed together, ONE tear", "bust card, white background, front view"),
   "B — 배율 무시", "작화선생 — 같은 카드에서 하루처럼 크게 우는 얼굴", "Show it BIG: wailing with mouth wide open and two tear streams",
-  [("A가 차분한 성격으로 보이나", "#s4"), ("B는 다른 사람처럼 보이나", "#s4"), ("30대 후반 성인인가", None)])
+  [("A가 차분한 성격으로 보이나", "#s4"), ("B는 다른 사람처럼 보이나", "#s4"), ("20대 후반 성인인가", None)])
