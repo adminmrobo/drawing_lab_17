@@ -15,7 +15,7 @@ PARTS = [P1, P2, P3, P4, P5, P6, P7, P8, P9]
 PAGE = {P["no"]: P["file"] for P in PARTS}
 PAGE[0] = "index.html"; PAGE[10] = "practice/index.html"
 
-RATE = ("All characters are adults (women in their twenties unless stated; the Drawing Teacher is a woman in her late thirties; the Professor is an adult man) with adult faces and adult proportions of about 7 heads tall (horizontally longer eyes, a defined nose); never childlike.\n"
+RATE = ("All characters are adults (women in their twenties unless stated; the Drawing Teacher is a woman in her late twenties; the Professor is an adult man) with adult faces and adult proportions of about 7 heads tall (horizontally longer eyes, a defined nose); never childlike.\n"
         "Broadcast-safe, general TV level: natural adult body shapes and fitted everyday clothing are fine, in any pose or camera angle; no nudity, no underwear or lingerie, no see-through clothing, nothing explicit.\n"
         "No school uniforms or school clothing.\n"
         "Not resembling any real person or famous character; no text, letters, numbers or logos in the image.")
@@ -28,7 +28,7 @@ CH = {
  "haru": "Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes)",
  "sia": "Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessory, gray eyes, small silver earrings)",
  "moa": "Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes)",
- "teacher": "the Drawing Teacher (adult woman in her late thirties, mature calm face, short dark navy bob, a pencil tucked behind one ear)",
+ "teacher": "the Drawing Teacher (adult woman in her late twenties, mature calm face, short dark navy bob, a pencil tucked behind one ear)",
  "doctor": "the Professor (adult man, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, teal rectangular glasses)",
  "fly": "the Fruit Fly researcher (tiny cartoon fruit fly, large red compound eyes, retro dark blue helmet with a yellow-white stripe, tiny white lab coat, translucent wings)",
  "bot": "AbaBot (boxy beige retro CRT-monitor robot, dark green screen face with mint pixel eyes, short antenna topped with a red-brown abacus bead, gray arms, small tank treads)",
