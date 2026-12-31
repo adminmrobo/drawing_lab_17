@@ -61,7 +61,7 @@
 
 요청문 원본은 `build/make_requests.py`, 전체 목록은 `docs/gemini_jobs_all.jsonl`. 컨버팅 그림 152장은 [fruitfly-lab-expressions 갤러리 가져오기](https://adminmrobo.github.io/fruitfly-lab-expressions/gallery_import.html)에 GX-E070~GX-E221로 더했습니다.
 
-- 인형으로 직접 돌려 보기: 1~8부 끝에 그 부의 표정이나 자세를 한 일곱 인형을 두고 [캐릭터 엔진](https://adminmrobo.github.io/drawing_lab_engine_part01/)의 같은 장면으로 연결합니다(한국어판). 자료 `build/dolls.json`, 그림 `assets/dolls/`, 넣는 코드 `build/add_dolls.py`
+- 인형으로 직접 돌려 보기: 1~8부 끝에 그 부의 표정이나 자세를 한 일곱 인형을 두고 [캐릭터 엔진](https://adminmrobo.github.io/drawing_lab_engine_part01/)의 같은 장면으로 연결합니다(한국어판과 여섯 외국어판). 자료 `build/dolls.json`, 그림 `assets/dolls/`, 넣는 코드 `build/add_dolls.py`
 
 ## 빌드와 점검
 ```
