@@ -52,7 +52,33 @@
     "w": 270,
     "h": 270
    }
-  ]
+  ],
+  "tr": {
+   "en": [
+    "A joyful face with sparkling eyes. The eyes stay wide open and the mouth is open.",
+    "Press \"Joy\". It is the same emotion, but this time the eyes close."
+   ],
+   "zh": [
+    "眼睛闪亮的喜悦表情。眼睛睁大，嘴张开。",
+    "点击“喜悦”。同样是喜悦，这次眼睛是闭着的。"
+   ],
+   "ja": [
+    "目を輝かせて喜ぶ顔です。目を大きく開けたまま、口も開いています。",
+    "表情で「喜び」を押してください。同じ喜びでも、今度は目が閉じます。"
+   ],
+   "uz": [
+    "Koʻzlari chaqnagan quvonchli yuz. Koʻzlar katta ochiq, ogʻiz ham ochiq.",
+    "«Quvonch»ni bosing. Hissiyot oʻsha, lekin bu safar koʻzlar yumiladi."
+   ],
+   "ru": [
+    "Радостное лицо с сияющими глазами. Глаза широко раскрыты, рот открыт.",
+    "Нажмите «Радость». Эмоция та же, но теперь глаза закрыты."
+   ],
+   "vi": [
+    "Khuôn mặt vui với đôi mắt long lanh. Mắt mở to và miệng há.",
+    "Bấm \"Vui\". Cũng là niềm vui nhưng lần này mắt nhắm lại."
+   ]
+  }
  },
  "02_surprise.html": {
   "see": "충격을 받은 얼굴입니다. 눈동자가 아주 작아졌습니다.",
@@ -107,7 +133,33 @@
     "w": 270,
     "h": 270
    }
-  ]
+  ],
+  "tr": {
+   "en": [
+    "A shocked face. The irises have become very small.",
+    "In \"Adjust one by one\", raise \"Iris size\" to 100 and see how much the shock weakens."
+   ],
+   "zh": [
+    "震惊的脸。瞳孔变得非常小。",
+    "在“逐项调整”中把“瞳孔大小”增大到 100，看惊讶减弱多少。"
+   ],
+   "ja": [
+    "ショックを受けた顔です。瞳がとても小さくなっています。",
+    "「一つずつ調節する」で「瞳の大きさ」を100まで大きくし、驚きがどれだけ弱まるか見てください。"
+   ],
+   "uz": [
+    "Shok holatidagi yuz. Qorachiqlar juda kichraygan.",
+    "«Birma-bir sozlash»da «Qorachiq kattaligi»ni 100 gacha oshirib, hayrat qancha susayishini koʻring."
+   ],
+   "ru": [
+    "Потрясённое лицо. Радужки стали совсем маленькими.",
+    "В «Настроить по отдельности» увеличьте «Размер радужки» до 100 и посмотрите, насколько слабее станет потрясение."
+   ],
+   "vi": [
+    "Khuôn mặt sốc. Tròng mắt trở nên rất nhỏ.",
+    "Ở \"Chỉnh từng phần\", tăng \"Cỡ tròng mắt\" lên 100 và xem vẻ sốc yếu đi bao nhiêu."
+   ]
+  }
  },
  "03_anger.html": {
   "see": "두 눈을 꽉 감은 화난 얼굴입니다. 미간 쪽으로 힘이 모였습니다.",
@@ -162,7 +214,33 @@
     "w": 270,
     "h": 270
    }
-  ]
+  ],
+  "tr": {
+   "en": [
+    "An angry face with both eyes squeezed shut. The tension gathers between the eyebrows.",
+    "Press \"Anger\" and compare it with an angry glare."
+   ],
+   "zh": [
+    "紧闭双眼的愤怒表情。力量集中在眉间。",
+    "点击“愤怒”，与瞪视的愤怒比较。"
+   ],
+   "ja": [
+    "両目をぎゅっと閉じた怒りの顔です。眉間に力が集まっています。",
+    "表情で「怒り」を押し、にらむ怒りと比べてください。"
+   ],
+   "uz": [
+    "Ikkala koʻzini qattiq yumgan gʻazabli yuz. Zoʻriqish qoshlar orasiga yigʻilgan.",
+    "«Gʻazab»ni bosib, tikilib qaragan gʻazab bilan solishtiring."
+   ],
+   "ru": [
+    "Сердитое лицо с зажмуренными глазами. Напряжение собрано между бровями.",
+    "Нажмите «Гнев» и сравните с гневным взглядом в упор."
+   ],
+   "vi": [
+    "Khuôn mặt giận nhắm chặt hai mắt. Lực dồn vào giữa hai lông mày.",
+    "Bấm \"Giận\" và so với kiểu giận trừng mắt."
+   ]
+  }
  },
  "04_sad.html": {
   "see": "소리 내어 우는 얼굴입니다. 눈을 꽉 감고 입을 크게 벌렸습니다.",
@@ -217,7 +295,33 @@
     "w": 270,
     "h": 270
    }
-  ]
+  ],
+  "tr": {
+   "en": [
+    "A face crying out loud. The eyes are squeezed shut and the mouth is wide open.",
+    "Press \"Sadness\" and compare it with sadness held in."
+   ],
+   "zh": [
+    "放声大哭的脸。眼睛紧闭，嘴大张。",
+    "点击“悲伤”，与忍住的悲伤比较。"
+   ],
+   "ja": [
+    "声を上げて泣く顔です。目をぎゅっと閉じ、口を大きく開けています。",
+    "表情で「悲しみ」を押し、こらえる悲しみと比べてください。"
+   ],
+   "uz": [
+    "Ovoz chiqarib yigʻlayotgan yuz. Koʻzlar qattiq yumilgan, ogʻiz katta ochilgan.",
+    "«Qaygʻu»ni bosib, ichga yutilgan qaygʻu bilan solishtiring."
+   ],
+   "ru": [
+    "Лицо, плачущее навзрыд. Глаза зажмурены, рот широко открыт.",
+    "Нажмите «Грусть» и сравните со сдержанной грустью."
+   ],
+   "vi": [
+    "Khuôn mặt khóc thành tiếng. Mắt nhắm chặt, miệng há to.",
+    "Bấm \"Buồn\" và so với nỗi buồn kìm nén."
+   ]
+  }
  },
  "05_dislike.html": {
   "see": "싫어서 고개를 돌린 얼굴입니다. 눈이 가늘어졌습니다.",
@@ -272,7 +376,33 @@
     "w": 270,
     "h": 270
    }
-  ]
+  ],
+  "tr": {
+   "en": [
+    "A face turned away in dislike. The eyes are narrowed.",
+    "In \"Adjust one by one\", raise \"Left/right difference\" of the eyebrows to make a face scrunched to one side."
+   ],
+   "zh": [
+    "因厌恶而转开的脸。眼睛眯起。",
+    "在“逐项调整”中增大眉毛的“左右差”，做出向一侧皱起的脸。"
+   ],
+   "ja": [
+    "嫌で顔をそむけた姿です。目が細くなっています。",
+    "「一つずつ調節する」で眉の「左右の差」を大きくし、片側にゆがんだ顔を作ってみてください。"
+   ],
+   "uz": [
+    "Yoqtirmay burilgan yuz. Koʻzlar qisilgan.",
+    "«Birma-bir sozlash»da qoshning «Chap/oʻng farqi»ni oshirib, bir tomonga burishgan yuz yasang."
+   ],
+   "ru": [
+    "Лицо, отвёрнутое от неприязни. Глаза сужены.",
+    "В «Настроить по отдельности» увеличьте «Разницу сторон» бровей и сделайте лицо, скривлённое набок."
+   ],
+   "vi": [
+    "Khuôn mặt quay đi vì không thích. Mắt nheo lại.",
+    "Ở \"Chỉnh từng phần\", tăng \"Chênh lệch hai bên\" của lông mày để tạo khuôn mặt nhăn về một phía."
+   ]
+  }
  },
  "06_fear.html": {
   "see": "두려워하는 얼굴입니다. 눈이 커지고 얼굴 위쪽에 그늘이 졌습니다.",
@@ -327,7 +457,33 @@
     "w": 270,
     "h": 270
    }
-  ]
+  ],
+  "tr": {
+   "en": [
+    "A frightened face. The eyes are wide and a shadow falls over the upper face.",
+    "In \"Adjust one by one\", raise and lower the mouth \"Corners\" and find where fear and surprise part."
+   ],
+   "zh": [
+    "恐惧的脸。眼睛睁大，脸上半部有阴影。",
+    "在“逐项调整”中上下移动“嘴角”，找出恐惧与惊讶的分界。"
+   ],
+   "ja": [
+    "恐れている顔です。目が大きくなり、顔の上のほうに影が落ちています。",
+    "「一つずつ調節する」で「口角」を上げ下げし、恐れと驚きの分かれ目を探してください。"
+   ],
+   "uz": [
+    "Qoʻrqqan yuz. Koʻzlar kattalashgan, yuzning yuqorisiga soya tushgan.",
+    "«Birma-bir sozlash»da ogʻiz «Burchaklari»ni koʻtarib-tushirib, qoʻrquv va hayrat ajraladigan joyni toping."
+   ],
+   "ru": [
+    "Испуганное лицо. Глаза широко раскрыты, на верх лица легла тень.",
+    "В «Настроить по отдельности» двигайте «Уголки» рта вверх и вниз и найдите границу между страхом и удивлением."
+   ],
+   "vi": [
+    "Khuôn mặt sợ hãi. Mắt mở to, phần trên khuôn mặt phủ bóng.",
+    "Ở \"Chỉnh từng phần\", nâng và hạ \"Khóe miệng\" để tìm chỗ phân biệt sợ và ngạc nhiên."
+   ]
+  }
  },
  "08_gemini_sheet.html": {
   "see": "분노를 세기 50%로 맞춘 얼굴입니다. 일곱 명 모두 같은 숫자를 썼습니다.",
@@ -382,7 +538,33 @@
     "w": 270,
     "h": 270
    }
-  ]
+  ],
+  "tr": {
+   "en": [
+    "Anger set to 50% strength. All seven use the same number.",
+    "Raise \"Strength\" to 100% and read how the expression part of the text below changes."
+   ],
+   "zh": [
+    "强度设为 50% 的愤怒。七个人都用了相同的数值。",
+    "把“强度”升到 100%，看下方文字中的表情部分如何变化。"
+   ],
+   "ja": [
+    "怒りを強さ50%にした顔です。七人とも同じ数字を使いました。",
+    "「強さ」を100%に上げ、下の文で表情の部分がどう変わるか読んでください。"
+   ],
+   "uz": [
+    "Kuchi 50% qilingan gʻazab. Yettovida ham bir xil raqam.",
+    "«Kuchi»ni 100% ga oshirib, pastdagi matnning ifoda qismi qanday oʻzgarishini oʻqing."
+   ],
+   "ru": [
+    "Гнев силой 50%. У всех семи одно и то же число.",
+    "Поднимите «Силу» до 100% и прочитайте, как изменится часть о выражении в тексте ниже."
+   ],
+   "vi": [
+    "Cơn giận đặt ở cường độ 50%. Cả bảy người dùng cùng một con số.",
+    "Tăng \"Cường độ\" lên 100% và đọc xem phần biểu cảm trong câu bên dưới thay đổi thế nào."
+   ]
+  }
  },
  "07_body_angle.html": {
   "see": "화난 얼굴을 낮은 카메라로 올려다본 모습입니다.",
@@ -437,6 +619,32 @@
     "w": 270,
     "h": 270
    }
-  ]
+  ],
+  "tr": {
+   "en": [
+    "An angry face seen from below with a low camera.",
+    "Raise \"Up/down\" to 28 degrees and look down. Compare whether the same expression looks weaker."
+   ],
+   "zh": [
+    "低机位仰视的愤怒表情。",
+    "把“上下”升到 28 度俯视，比较同一表情是否显得较弱。"
+   ],
+   "ja": [
+    "怒った顔を低いカメラで見上げた姿です。",
+    "「上下」を28度に上げて見下ろしてください。同じ表情が弱く見えるか比べます。"
+   ],
+   "uz": [
+    "Gʻazabli yuz past kameradan koʻrilgan.",
+    "«Yuqori/past»ni 28 darajaga koʻtarib, tepadan qarang. Oʻsha ifoda kuchsizroq koʻrinadimi, solishtiring."
+   ],
+   "ru": [
+    "Сердитое лицо, снятое снизу.",
+    "Поднимите «Вверх/вниз» до 28 градусов. Сравните, кажется ли то же выражение слабее."
+   ],
+   "vi": [
+    "Khuôn mặt giận nhìn lên từ máy quay thấp.",
+    "Nâng \"Lên/xuống\" lên 28 độ để nhìn xuống. So xem cùng biểu cảm có trông yếu hơn không."
+   ]
+  }
  }
 }
