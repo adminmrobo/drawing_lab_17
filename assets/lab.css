@@ -265,3 +265,5 @@ nav.top .i18n-pick select{max-width:34vw}
 .cvcard .ph-art b{font-size:11px}
 .cvcard .ph-art span{font-size:11px}
 .cvcard .art img{width:100%;height:auto;display:block}
+
+.kg-item,.kg-item div{overflow-wrap:anywhere}

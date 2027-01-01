@@ -13,6 +13,7 @@ from conv import CONV_BY_PART, CAT_KO
 from img_notes import ALT, MAKE_RES
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+KG_EN = json.load(open(os.path.join(ROOT, "build", "kg_en.json"), encoding="utf-8"))  # 지식 색인의 영어 이름
 VER = "v1.0"
 DATE = "2026-12-15"
 SITE = "https://adminmrobo.github.io/drawing_lab_17/"
@@ -278,7 +279,7 @@ def failcard(f):
 
 # ---------------- 지식 색인
 def kg_block(page, pages):
-    nodes = [dict(id="lab:" + i, type=t, label=dict(ko=ko, en=en), page=p, anchor=a, definition=dict(ko=d), source="lab:work/structure_first_drawing_17")
+    nodes = [dict(id="lab:" + i, type=t, label=dict(ko=ko, en=KG_EN.get(en, en)), page=p, anchor=a, definition=dict(ko=d), source="lab:work/structure_first_drawing_17")
              for i, t, ko, en, p, a, d in KG if p in pages]
     ids = {n["id"] for n in nodes}
     edges = [dict(s="lab:" + s, p=p, o="lab:" + o) for s, p, o in KG_EDGES if "lab:" + s in ids and "lab:" + o in ids]
